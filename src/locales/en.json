@@ -1,0 +1,430 @@
+{
+  "navbar": {
+    "home": "Home",
+    "marketPrice": "Market Price",
+    "fertilizer": "Fertilizer & Soil Health",
+    "cropAdvisory": "Crop Advisory",
+    "pestControl": "Plant Disease & Pest Control"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "message": "Sorry, the page you're looking for doesn't exist or has been moved.",
+    "backToHome": "Back to Home",
+    "contactSupport": "If you believe this is an error, please contact our support team."
+  },
+  "hero": {
+    "headline": "Growing the Future with",
+    "headlineAccent": "Smart Agriculture",
+    "subtext": "Empowering farmers with real-time market insights, soil health monitoring, crop advisory services, and advanced pest control solutions.",
+    "explorePlatform": "Explore Platform",
+    "watchDemo": "Watch Demo",
+    "stats": {
+      "activeFarmers": "Active Farmers",
+      "activeFarmersValue": "50K+",
+      "acresMonitored": "Acres Monitored",
+      "acresMonitoredValue": "1M+",
+      "uptimeGuarantee": "Uptime Guarantee",
+      "uptimeGuaranteeValue": "99%"
+    }
+  },
+  "about": {
+    "title": "About",
+    "titleAccent": "AgroTech",
+    "paragraph1": "This comprehensive platform provides farmers with cutting-edge tools and insights to maximize crop yields, optimize resource usage, and make data-driven decisions. From real-time market prices to advanced soil health analysis, we're revolutionizing modern agriculture through technology and innovation.",
+    "paragraph2": "Our mission is to bridge the gap between traditional farming practices and modern technology, empowering farmers with the knowledge and tools they need to succeed in today's competitive agricultural landscape.",
+    "features": {
+      "marketData": {
+        "title": "Real-time Market Data",
+        "description": "Get up-to-date pricing information for optimal selling decisions"
+      },
+      "soilHealth": {
+        "title": "Soil Health Monitoring",
+        "description": "Advanced analysis to maintain and improve your soil quality"
+      },
+      "pestControl": {
+        "title": "Pest & Disease Control",
+        "description": "Early detection and treatment recommendations for crop protection"
+      }
+    },
+    "smartMonitoring": {
+      "title": "Smart Monitoring",
+      "description": "Real-time crop health tracking"
+    },
+    "stats": {
+      "support": {
+        "value": "24/7",
+        "label": "Support Available"
+      },
+      "analytics": {
+        "value": "AI-Powered",
+        "label": "Analytics"
+      }
+    }
+  },
+  "services": {
+    "title": "Our",
+    "titleAccent": "Services",
+    "description": "Comprehensive agricultural solutions designed to empower farmers with the tools and insights needed for successful modern farming.",
+    "viewMore": "View More",
+    "items": {
+      "marketPrice": {
+        "title": "Market Price",
+        "description": "Access real-time market prices for crops, commodities, and agricultural products. Make informed selling decisions with comprehensive pricing analytics and market trends."
+      },
+      "fertilizer": {
+        "title": "Fertilizer & Soil Health",
+        "description": "Get personalized fertilizer recommendations and comprehensive soil health analysis. Optimize your soil nutrition for maximum crop yields and sustainable farming."
+      },
+      "cropAdvisory": {
+        "title": "Crop Advisory",
+        "description": "Receive expert crop advisory services tailored to your specific needs. Get guidance on planting schedules, crop selection, and best farming practices."
+      },
+      "pestControl": {
+        "title": "Plant Disease & Pest Control",
+        "description": "Early detection and treatment of plant diseases and pest infestations. Protect your crops with AI-powered diagnosis and targeted treatment recommendations."
+      }
+    },
+    "cta": {
+      "title": "Ready to Transform Your Farm?",
+      "description": "Join thousands of farmers who are already using our platform to optimize their operations.",
+      "button": "Get Started Today"
+    }
+  },
+  "marketPrice": {
+    "title": "Market Price Analytics",
+    "backToHome": "Back to Home",
+    "description": "Stay ahead with real time market prices, comprehensive analytics, and data-driven insights for all major crops and agricultural commodities."
+  },
+  "cropAdvisory": {
+    "title": "Crop Advisory",
+    "backToHome": "Back to Home",
+    "description": "Get personalized crop recommendations and expert advice tailored to your specific farming conditions.",
+    "formTitle": "Enter Your Farm Details",
+    "seasonType": "Season Type",
+    "selectSeason": "Select season",
+    "kharif": "Kharif",
+    "rabi": "Rabi",
+    "zaid": "Zaid",
+    "fieldArea": "Area of Field (hectares)",
+    "fieldAreaPlaceholder": "Enter area in hectares",
+    "temperature": "Temperature (°C)",
+    "temperaturePlaceholder": "Enter temperature",
+    "humidity": "Humidity (%)",
+    "humidityPlaceholder": "Enter humidity percentage",
+    "soilMoisture": "Soil Moisture (%)",
+    "soilMoisturePlaceholder": "Enter soil moisture percentage",
+    "soilType": "Soil Type",
+    "selectSoilType": "Select soil type",
+    "sandy": "Sandy",
+    "loamy": "Loamy",
+    "clay": "Clay",
+    "silt": "Silt",
+    "chalky": "Chalky",
+    "peaty": "Peaty",
+    "nitrogen": "Nitrogen (N) (kg/ha)",
+    "nitrogenPlaceholder": "Enter nitrogen content",
+    "phosphorus": "Phosphorus (P) (kg/ha)",
+    "phosphorusPlaceholder": "Enter phosphorus content",
+    "potassium": "Potassium (K) (kg/ha)",
+    "potassiumPlaceholder": "Enter potassium content",
+    "pH": "pH Level (0-14)",
+    "pHPlaceholder": "Enter pH level",
+    "getAdvisory": "Get Advisory",
+    "advisoryResults": "Crop Advisory Results",
+    "basedOnInfo": "Based on your provided information",
+    "recommendedCrop": "Recommended Crop",
+    "advisory": "Advisory",
+    "farmingRecommendations": "Farming Recommendations",
+    "disclaimer": "This is a preliminary recommendation. Consult with local agricultural experts for detailed guidance.",
+    "printReport": "Print Report",
+    "alternatives": "Other good options",
+    "suitability": "Suitability {{score}}/100",
+    "aiAdvisoryOff": "The ranking above comes from a transparent scoring model (temperature, pH, soil, water, nutrients). A written AI explanation appears here when the server has a Gemini API key."
+  },
+  "fertilizer": {
+    "title": "Fertilizer & Soil Health",
+    "backToHome": "Back to Home",
+    "description": "Optimize your soil nutrition with personalized fertilizer recommendations based on soil analysis.",
+    "formTitle": "Soil Analysis & Fertilizer Calculator",
+    "cropType": "Crop Type",
+    "cropTypePlaceholder": "e.g., Wheat, Rice, Corn",
+    "fieldArea": "Field Area (hectares)",
+    "fieldAreaPlaceholder": "e.g., 2.5",
+    "temperature": "Temperature (°C)",
+    "temperaturePlaceholder": "e.g., 25",
+    "humidity": "Humidity (%)",
+    "humidityPlaceholder": "e.g., 65",
+    "soilMoisture": "Soil Moisture (%)",
+    "soilMoisturePlaceholder": "e.g., 30",
+    "soilType": "Soil Type",
+    "selectSoilType": "Select soil type",
+    "sandy": "Sandy",
+    "loamy": "Loamy",
+    "clay": "Clay",
+    "silty": "Silty",
+    "peaty": "Peaty",
+    "chalky": "Chalky",
+    "nitrogen": "Nitrogen - N (kg/ha)",
+    "nitrogenPlaceholder": "e.g., 50",
+    "phosphorus": "Phosphorus - P (kg/ha)",
+    "phosphorusPlaceholder": "e.g., 20",
+    "potassium": "Potassium - K (kg/ha)",
+    "potassiumPlaceholder": "e.g., 30",
+    "pH": "pH Level (0-14)",
+    "pHPlaceholder": "Enter pH level",
+    "getAdvisory": "Get Advisory",
+    "advisoryReport": "Fertilizer Advisory Report",
+    "crop": "Crop",
+    "area": "Area",
+    "hectares": "hectares",
+    "soilTypeLabel": "Soil Type",
+    "phLabel": "pH",
+    "notSpecified": "Not specified",
+    "recommendations": "Agricultural Recommendations",
+    "fertilizerRequirements": "Fertilizer Requirements",
+    "dap": "DAP",
+    "urea": "Urea",
+    "potash": "Potash",
+    "additionalNutrients": "Additional Nutrient Needs",
+    "printReport": "Print Report",
+    "newAnalysis": "New Analysis",
+    "agriculturalRecommendations": "Agricultural Recommendations",
+    "cropInfo": "Crop Information",
+    "soilCondition": "Soil Condition",
+    "currentNutrients": "Current Nutrient Levels",
+    "applicationTiming": "Fertilizer Application Timing",
+    "soilManagement": "Soil Management Tips",
+    "disclaimer": "These recommendations are based on the data you provided. Consult with local agricultural experts for detailed guidance.",
+    "mop": "MOP (Potash)",
+    "dapHint": "Gives phosphorus + some nitrogen",
+    "ureaHint": "Gives nitrogen (46% N)",
+    "mopHint": "Gives potassium (60% K₂O)",
+    "forWholeField": "Total for your whole field of {{area}} ha",
+    "aiAdvisory": "AI advisory",
+    "aiAdvisoryOff": "The quantities above are calculated with a fixed agronomy formula. A written AI explanation appears here when the server has a Gemini API key.",
+    "similarCases": "Similar farms in our dataset",
+    "similarCasesHint": "Real records closest to your conditions, shown so you can see where the advice comes from.",
+    "datasetSuggestion": "Most used there: {{name}}.",
+    "shortBy": "{{amount}} short of crop need"
+  },
+  "plantDisease": {
+    "title": "Plant Disease & Pest Control",
+    "backToHome": "Back to Home",
+    "description": "Identify and treat plant diseases and pest infestations with AI-powered diagnosis and targeted recommendations.",
+    "imageUpload": "Image Upload",
+    "uploadPhoto": "Upload a photo of your plant",
+    "camera": "Camera",
+    "takePhoto": "Take a photo with your camera",
+    "voiceInput": "Voice Input",
+    "describeByVoice": "Describe the symptoms by voice",
+    "textInput": "Text Input",
+    "typeSymptoms": "Type the symptoms you observe",
+    "uploadImageTitle": "Upload an image of your plant",
+    "dragDropImage": "Drag and drop your image here, or click to browse",
+    "takePhotoTitle": "Take a photo with your camera",
+    "cameraButtonInfo": "Click the button below to access your camera",
+    "openCamera": "Open Camera",
+    "voiceDescriptionTitle": "Describe the symptoms by voice",
+    "voiceButtonInfo": "Click the button and start speaking",
+    "startRecording": "Start Recording",
+    "textDescriptionTitle": "Describe the symptoms you observe",
+    "textPlaceholder": "Example: Yellow spots on tomato leaves, curling edges, small white insects underneath...",
+    "getResults": "Get Results",
+    "identifyIssueQuestion": "Upload photos to identify the problem",
+    "plantImageUpload": "Leaf / plant photo",
+    "pestImageUpload": "Pest photo",
+    "uploadPlantPhoto": "Upload a clear photo of the affected leaf",
+    "uploadPestPhoto": "Upload a photo of the insect / pest",
+    "needImage": "Please upload at least one photo.",
+    "analyze": "Analyze",
+    "analyzing": "Analyzing...",
+    "resultsTitle": "Analysis Results",
+    "analysisComplete": "Analysis complete",
+    "analysisCompleteText": "Review the findings and recommended actions below.",
+    "diseaseAnalysis": "Plant disease",
+    "pestAnalysis": "Pest",
+    "detected": "Detected",
+    "recommendations": "Analysis & recommendations",
+    "controlMeasures": "Damage & control measures",
+    "modelPrediction": "Vision model prediction: {{label}} ({{confidence}}% confidence)",
+    "disclaimer": "AI diagnosis can be wrong. Before spraying chemicals, confirm with your nearest KVK or agriculture officer."
+  },
+  "footer": {
+    "companyName": "AgroTech",
+    "companyDescription": "Empowering farmers with cutting-edge technology and data-driven insights for sustainable and profitable agriculture.",
+    "contact": {
+      "email": "mobo@kgpian.iitkgp.ac.in",
+      "phone": "+91 7481848499",
+      "address": "IIT Kharagpur"
+    },
+    "sections": {
+      "services": {
+        "title": "Services",
+        "links": {
+          "marketPrice": "Market Price",
+          "fertilizer": "Fertilizer & Soil Health",
+          "cropAdvisory": "Crop Advisory",
+          "pestControl": "Plant Disease Control"
+        }
+      },
+      "company": {
+        "title": "Company",
+        "links": {
+          "about": "About Us",
+          "contact": "Contact",
+          "careers": "Careers",
+          "privacy": "Privacy Policy",
+          "termsOfService": "Terms of Service",
+          "cookiePolicy": "Cookie Policy"
+        }
+      },
+      "support": {
+        "title": "Support",
+        "links": {
+          "helpCenter": "Help Center",
+          "documentation": "Documentation",
+          "apiReference": "API Reference",
+          "community": "Community"
+        }
+      }
+    },
+    "newsletter": {
+      "title": "Subscribe to our newsletter",
+      "description": "Get the latest updates and news delivered to your inbox.",
+      "placeholder": "Your email address",
+      "button": "Subscribe"
+    },
+    "followUs": "Follow Us",
+    "copyright": "© 2023 AgroTech. All rights reserved.",
+    "language": "Language"
+  },
+  "chatbot": {
+    "openChat": "Open chat",
+    "closeChat": "Close chat",
+    "startConversation": "Ask AgriBot anything about farming, by typing, speaking 🎤 or sending a leaf photo ➕",
+    "typeMessage": "Type a message...",
+    "voiceInputSoon": "Voice input coming soon.",
+    "fileUploaded": "Photo sent:",
+    "fileReceived": "I received your file. This is a placeholder response.",
+    "clearChat": "Clear chat",
+    "onlyImages": "I can only check photos of leaves or pests. Please send an image.",
+    "microphoneError": "Could not use the microphone. Please allow microphone access in your browser.",
+    "processing": "🎤 Listening to your message...",
+    "recording": "Recording... tap the mic again to send",
+    "thinking": "AgriBot is thinking...",
+    "playAudio": "Play answer",
+    "voiceInput": "Speak your question",
+    "uploadPhoto": "Send a leaf photo",
+    "send": "Send",
+    "suggestions": {
+      "q1": "When should I sow wheat?",
+      "q2": "How do I control pink bollworm in cotton?",
+      "q3": "How do I get a Soil Health Card?"
+    }
+  },
+  "form": {
+    "area": "Field Area (hectares)",
+    "temperature": "Temperature (°C)",
+    "humidity": "Humidity (%)",
+    "moisture": "Soil Moisture (%)",
+    "nitrogen": "Soil Nitrogen - N (kg/ha)",
+    "phosphorus": "Soil Phosphorus - P (kg/ha)",
+    "potassium": "Soil Potassium - K (kg/ha)",
+    "ph": "Soil pH (0-14)",
+    "example": "e.g.",
+    "soilType": "Soil Type",
+    "selectSoilType": "Select soil type",
+    "selectCrop": "Select crop",
+    "selectRequired": "Please choose all the options in the form.",
+    "calculating": "Calculating...",
+    "soilCardHint": "Use the N, P, K and pH values from your Soil Health Card."
+  },
+  "soilTypes": {
+    "black": "Black",
+    "clayey": "Clayey",
+    "loamy": "Loamy",
+    "red": "Red",
+    "sandy": "Sandy"
+  },
+  "crops": {
+    "wheat": "Wheat",
+    "paddy": "Paddy (Rice)",
+    "maize": "Maize",
+    "barley": "Barley",
+    "cotton": "Cotton",
+    "sugarcane": "Sugarcane",
+    "millets": "Millets",
+    "pulses": "Pulses",
+    "ground_nuts": "Groundnut",
+    "oil_seeds": "Oilseeds (Mustard)",
+    "tobacco": "Tobacco"
+  },
+  "units": {
+    "kg": "kg",
+    "ha": "ha"
+  },
+  "nutrients": {
+    "N": "Nitrogen (N)",
+    "P": "Phosphorus (P)",
+    "K": "Potassium (K)"
+  },
+  "levels": {
+    "low": "Low",
+    "medium": "Medium",
+    "adequate": "Adequate",
+    "water_low": "low water need",
+    "water_medium": "medium water need",
+    "water_high": "high water need"
+  },
+  "ph": {
+    "strongly_acidic": {
+      "label": "Strongly acidic soil",
+      "advice": "Apply agricultural lime as per soil test; acidic soil locks up phosphorus."
+    },
+    "acidic": {
+      "label": "Slightly acidic soil",
+      "advice": "Add well-rotted farmyard manure; use lime only if pH keeps falling."
+    },
+    "optimal": {
+      "label": "Ideal pH",
+      "advice": "pH is in the ideal range for most crops."
+    },
+    "alkaline": {
+      "label": "Slightly alkaline soil",
+      "advice": "Add organic matter, and use gypsum if the soil is sodic."
+    },
+    "strongly_alkaline": {
+      "label": "Strongly alkaline soil",
+      "advice": "Gypsum reclamation is recommended; consult your nearest KVK."
+    }
+  },
+  "schedule": {
+    "when": "When",
+    "fertilizer": "Fertilizer",
+    "amount": "Amount",
+    "basal": "At sowing (basal)",
+    "first_top_dressing": "1st top dressing (~25-30 days)",
+    "second_top_dressing": "2nd top dressing (~45-60 days)"
+  },
+  "seasons": {
+    "kharif": "Kharif (June-October)",
+    "rabi": "Rabi (October-March)",
+    "zaid": "Zaid (March-June)"
+  },
+  "factors": {
+    "temperature": "Temperature",
+    "ph": "Soil pH",
+    "soil": "Soil type",
+    "water": "Soil moisture",
+    "nutrients": "Soil nutrients",
+    "suitable": "suitable",
+    "notIdeal": "not ideal",
+    "ideal": "ideal:"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "offline": "Cannot reach the AgroTech server. Check your internet connection, or start the backend (see README).",
+    "unavailable": "This AI feature is not available right now.",
+    "unknown": "An unknown error occurred."
+  }
+}

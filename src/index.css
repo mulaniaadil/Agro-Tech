@@ -1,0 +1,195 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 120 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 15% 15%;
+
+    /* Agriculture-themed primary green */
+    --primary: 120 60% 25%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Warm earth secondary */
+    --secondary: 25 35% 88%;
+    --secondary-foreground: 120 15% 15%;
+
+    --muted: 25 35% 92%;
+    --muted-foreground: 120 8% 46%;
+
+    /* Bright agriculture accent */
+    --accent: 95 75% 45%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 25 25% 88%;
+    --input: 25 25% 88%;
+    --ring: 120 60% 25%;
+
+    /* Agriculture gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(120 60% 25%), hsl(95 75% 45%));
+    --gradient-hero: linear-gradient(135deg, hsl(120 60% 25% / 0.8), hsl(95 75% 45% / 0.6));
+    --gradient-section: linear-gradient(180deg, hsl(0 0% 100%), hsl(25 35% 97%));
+
+    /* Agriculture shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(120 60% 25% / 0.2);
+    --shadow-glow: 0 0 40px hsl(95 75% 45% / 0.3);
+
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 120 15% 8%;
+    --foreground: 25 35% 95%;
+
+    --card: 120 15% 10%;
+    --card-foreground: 25 35% 95%;
+
+    --popover: 120 15% 10%;
+    --popover-foreground: 25 35% 95%;
+
+    --primary: 95 75% 65%;
+    --primary-foreground: 120 15% 8%;
+
+    --secondary: 120 10% 15%;
+    --secondary-foreground: 25 35% 95%;
+
+    --muted: 120 10% 15%;
+    --muted-foreground: 25 15% 65%;
+
+    --accent: 120 60% 35%;
+    --accent-foreground: 25 35% 95%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 25 35% 95%;
+
+    --border: 120 10% 18%;
+    --input: 120 10% 18%;
+    --ring: 95 75% 65%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Hero Section Styles */
+  .hero-section {
+    @apply relative min-h-screen flex items-center justify-center overflow-hidden;
+    background: linear-gradient(135deg, hsl(120 60% 25% / 0.8), hsl(95 75% 45% / 0.6));
+  }
+
+  .hero-background {
+    @apply absolute inset-0 w-full h-full object-cover;
+  }
+
+  .hero-overlay {
+    @apply absolute inset-0 bg-gradient-to-b from-primary/60 via-primary/40 to-primary/60;
+  }
+
+  .hero-content {
+    @apply relative z-10 text-center text-white max-w-4xl mx-auto px-4;
+  }
+
+  /* Section Styles */
+  .section-container {
+    @apply py-16 px-4 md:px-8;
+  }
+
+  .section-content {
+    @apply max-w-7xl mx-auto;
+  }
+
+  /* Navigation Styles */
+  .nav-sticky {
+    @apply fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border;
+    transition: var(--transition-smooth);
+  }
+
+  /* Button Styles */
+  .btn-hero {
+    @apply bg-accent text-accent-foreground hover:bg-accent/90 
+           px-8 py-4 rounded-lg font-semibold text-lg
+           shadow-lg hover:shadow-xl transform hover:scale-105
+           transition-all duration-300;
+  }
+
+  .btn-section {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90
+           px-6 py-3 rounded-lg font-medium
+           shadow-md hover:shadow-lg transform hover:scale-105
+           transition-all duration-300;
+  }
+
+  /* Service Card Styles */
+  .service-card {
+    @apply bg-card rounded-xl shadow-lg hover:shadow-xl p-8
+           transform hover:-translate-y-2 transition-all duration-300
+           border border-border;
+  }
+
+  /* Animation Classes */
+  .fade-in-up {
+    @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+  }
+
+  .fade-in-up.animate {
+    @apply opacity-100 translate-y-0;
+  }
+
+  .stagger-1 { animation-delay: 0.1s; }
+  .stagger-2 { animation-delay: 0.2s; }
+  .stagger-3 { animation-delay: 0.3s; }
+  .stagger-4 { animation-delay: 0.4s; }
+}

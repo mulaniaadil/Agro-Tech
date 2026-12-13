@@ -1,0 +1,6 @@
+# Optional: local Vision Transformer leaf-disease classifier.
+# Without these, /classify-disease still works using Gemini vision alone.
+# CPU-only PyTorch (smaller download):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.40
