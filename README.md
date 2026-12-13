@@ -4,6 +4,8 @@
 
 **A multilingual smart-farming assistant: fertilizer and soil-health calculator, crop advisory, AI plant-disease detection, mandi prices and a voice chatbot (AgriBot), in English, Hindi and Punjabi.**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-smartagrotechai.lovable.app-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://smartagrotechai.lovable.app/)
+
 
 
 ![React](https://img.shields.io/badge/React_18-20232A?logo=react&logoColor=61DAFB)
@@ -295,6 +297,8 @@ AgroTech/
 ---
 
 ## 🚀 Getting Started
+
+> 🌐 **Live demo:** [smartagrotechai.lovable.app](https://smartagrotechai.lovable.app/). It hosts the frontend only, with no backend, so the pages that need the API (fertilizer, crop advisory, disease detection, AgriBot) only work when you run the project locally with the steps below.
 
 ### Prerequisites
 - **Node.js 18+**
